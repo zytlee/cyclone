@@ -1,0 +1,14 @@
+{
+  "files": [
+    {
+      "name": "pakchunkNebula1-WindowsClient.pak",
+      "sha256": "6a70ec7d7015c45296da758e365baa4c415f88f5b477995d7171d793572af428",
+      "size": 1537457
+    },
+    {
+      "name": "pakchunkNebula1-WindowsClient.sig",
+      "sha256": "23c116bcf26c4f668bfb0b2665f05152c273be562891d419b61a7e91a83e3d11",
+      "size": 27532
+    }
+  ]
+}
