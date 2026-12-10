@@ -2,11 +2,21 @@
   "files": [
     {
       "name": "pakchunkNebula1-WindowsClient.pak",
-      "sha256": "8b24547c11e840370ccc2c659f01a998a71697ce697c41fcd129fd83f591a835",
-      "size": 68615666
+      "sha256": "aae754b179ed66a878d5b9b835b8cbe89805327220ef7e87bca35aed1395f6fb",
+      "size": 81788406
     },
     {
       "name": "pakchunkNebula1-WindowsClient.sig",
+      "sha256": "23c116bcf26c4f668bfb0b2665f05152c273be562891d419b61a7e91a83e3d11",
+      "size": 27532
+    },
+    {
+      "name": "pakchunkNebula2-WindowsClient_P.pak",
+      "sha256": "343921b1c738bbf6e3846e410c85dbbef4c5a0dc977089ed569bc4a40512014e",
+      "size": 92941778
+    },
+    {
+      "name": "pakchunkNebula2-WindowsClient_P.sig",
       "sha256": "23c116bcf26c4f668bfb0b2665f05152c273be562891d419b61a7e91a83e3d11",
       "size": 27532
     }
