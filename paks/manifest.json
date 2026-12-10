@@ -2,8 +2,8 @@
   "files": [
     {
       "name": "pakchunkNebula1-WindowsClient.pak",
-      "sha256": "bc594aa6e1126ec1907029959f3aa06ad187374b5e6d6ea79a56d11c25a96677",
-      "size": 68628006
+      "sha256": "8b24547c11e840370ccc2c659f01a998a71697ce697c41fcd129fd83f591a835",
+      "size": 68615666
     },
     {
       "name": "pakchunkNebula1-WindowsClient.sig",
