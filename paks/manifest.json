@@ -1,24 +1,24 @@
 {
   "files": [
     {
-      "name": "pakchunkNebula1-WindowsClient.pak",
-      "sha256": "eb894543f9c97e2d97a7500bfac8e7dbba141f6b3c1968e44766cfb9d665a838",
-      "size": 113943584
-    },
-    {
-      "name": "pakchunkNebula1-WindowsClient.sig",
-      "sha256": "23c116bcf26c4f668bfb0b2665f05152c273be562891d419b61a7e91a83e3d11",
-      "size": 27532
-    },
-    {
-      "name": "pakchunkCycloneLive-WindowsClient_P.pak",
+      "name": "pakchunk1008-WindowsClient_P.pak",
       "sha256": "351ae60425e7fca11e35c2048c84ff6ef037a0cc405b63b70716efbcbcada1e0",
       "size": 964374913
     },
     {
-      "name": "pakchunkCycloneLive-WindowsClient_P.sig",
+      "name": "pakchunk1008-WindowsClient_P.sig",
       "sha256": "10cf35ed8708450426a0f28ce92dcfa7ae24e97fae7c25facc4e88b78143239f",
       "size": 272576
+    },
+    {
+      "name": "pakchunk1009-WindowsClient.pak",
+      "sha256": "eb894543f9c97e2d97a7500bfac8e7dbba141f6b3c1968e44766cfb9d665a838",
+      "size": 113943584
+    },
+    {
+      "name": "pakchunk1009-WindowsClient.sig",
+      "sha256": "23c116bcf26c4f668bfb0b2665f05152c273be562891d419b61a7e91a83e3d11",
+      "size": 27532
     }
   ]
 }
