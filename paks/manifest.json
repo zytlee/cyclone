@@ -9,6 +9,16 @@
       "name": "pakchunkNebula1-WindowsClient.sig",
       "sha256": "23c116bcf26c4f668bfb0b2665f05152c273be562891d419b61a7e91a83e3d11",
       "size": 27532
+    },
+    {
+      "name": "pakchunkCycloneLive-WindowsClient_P.pak",
+      "sha256": "351ae60425e7fca11e35c2048c84ff6ef037a0cc405b63b70716efbcbcada1e0",
+      "size": 964374913
+    },
+    {
+      "name": "pakchunkCycloneLive-WindowsClient_P.sig",
+      "sha256": "10cf35ed8708450426a0f28ce92dcfa7ae24e97fae7c25facc4e88b78143239f",
+      "size": 272576
     }
   ]
 }
